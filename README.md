@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Vishal Singh 👋
 
-<!--
-**vishalsinghcs/vishalsinghcs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI) Student
 
-Here are some ideas to get you started:
+💻 I build web applications, Android apps, and AI-powered projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently exploring:
+
+* Machine Learning & Deep Learning
+* Natural Language Processing
+* System Design & Backend Development
+* Open Source
+
+🛠️ Tech Stack:
+`Python` `Java` `C++` `JavaScript` `React` `Node.js` `Express.js` `AWS` `Git`
+
+🚀 Notable Projects:
+
+* AI-powered Web Assistant
+* Android Voice Assistant
+* Password Manager
+* Civic Problem Reporter with AI
+
+📫 Connect with me:
+
+* Portfolio: https://imvishalsingh.vercel.app
+* LinkedIn: [Your LinkedIn URL]
+
+> Building useful software and continuously learning new technologies.
