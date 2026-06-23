@@ -1,64 +1,31 @@
 # Hi, I'm Vishal Singh 👋
 
-> Building AI systems, web applications, and developer tools. I enjoy turning ideas into products that people can actually use.
+### I enjoy turning ideas into products that people can actually use. Building AI systems and web apps that solve real problems.
 
 🎓 B.Tech CSE (AI) Student
 
-🧠 Interested in:
-- Machine Learning
-- Deep Learning
-- NLP
-- Backend Development
-- Cloud Computing
+#### Interested in:
+- Machine Learning (especially NLP)
+- Backend Engineering
+- Open Source
 
 🚀 Featured Projects
-- AI Web Assistant
-- Android Voice Assistant
-- Password Manager
-- Civic Problem Reporter with AI
+- [Intelli-Flow AI](https://github.com/yash-Bansal10/Intelli-Flow-AI) : Intelli-Flow AI replaces inefficient, timer-based traffic lights with a smart Deep Reinforcement Learning agent.
+- [Kiro](https://github.com/somcpp/JARVIS) : Kiro is an advanced AI-powered operating system automation framework designed to understand natural language commands and execute complex system tasks.
+- [Arogya-Saathi](https://github.com/vishalsinghcs/Arogya-Saathi) : A conversational AI system that brings accessible healthcare education to users over WhatsApp with voice support for low-literacy populations.
 
 ### Beyond Code
 
 I enjoy:
 
-- Building projects from scratch
 - Learning through experimentation
-- Exploring Linux and cloud technologies
+- Exploring AI and cloud technologies
 - Participating in hackathons
 - Reading about technology and science
 
+
 ### Tech Stack
 
-Python • Java • C++ • JavaScript • React • Node.js • Express.js • AWS
+`Python` • `Java` • `C++` • `PyTorch` • `React.js` • `Node.js` • `Express.js` • `MongoDB` • `AWS`
 
 📫 Portfolio: https://imvishalsingh.vercel.app
-
-# Hi, I'm Vishal Singh 👋
-
-🎓 B.Tech CSE (AI) Student
-
-💻 I build web applications, Android apps, and AI-powered projects.
-
-🌱 Currently exploring:
-
-* Machine Learning & Deep Learning
-* Natural Language Processing
-* System Design & Backend Development
-* Open Source
-
-🛠️ Tech Stack:
-`Python` `Java` `C++` `JavaScript` `React` `Node.js` `Express.js` `AWS` `Git`
-
-🚀 Notable Projects:
-
-* AI-powered Web Assistant
-* Android Voice Assistant
-* Password Manager
-* Civic Problem Reporter with AI
-
-📫 Connect with me:
-
-* Portfolio: https://imvishalsingh.vercel.app
-* LinkedIn: [Your LinkedIn URL]
-
-> Building useful software and continuously learning new technologies.
